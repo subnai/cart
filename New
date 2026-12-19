@@ -1,1 +1,1784 @@
-a
+#EXTM3U size="medium"
+
+#EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Sucessos
+https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+#EXTINF:-1 tvg-id="5f120f41b7d403000783a6d6" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Filmes Ação
+https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+#EXTINF:-1 tvg-id="5f12111c9e6c2c00078ef3bb" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Terror
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:-1 tvg-id="5f171d3442a0500007362f22" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/featuredImage.jpg" group-title="PLUTO TV",Filmes Suspense
+https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+#EXTINF:-1 tvg-id="5fa15ad6367e170007cdd098" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Ficção Científica
+https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+#EXTINF:-1 tvg-id="6479ff764f5ba5000878dfe2" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-id="6806d62369aec5b19cd628c0" tvg-logo="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Filmes de Luta
+https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
+#EXTINF:-1 tvg-id="5f12101f0b12f00007844c7c" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Comédia
+https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+#EXTINF:-1 tvg-id="62545ed3dab4380007582f7c" tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Comédia Romântica
+https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+#EXTINF:-1 tvg-id="5f171f988ab9780007fa95ea" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Romance
+https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+#EXTINF:-1 tvg-id="5f1210d14ae1f80007bafb1d" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Drama
+https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+#EXTINF:-1 tvg-id="663b9dc7cb3ea10008f1a0ce" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Bang Bang
+https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+#EXTINF:-1 tvg-id="5fa1612a669ba0000702017b" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Clássicos
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-id="66aa67493a4ad2000806d91b" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Terror Trash
+https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-id="685daaab9029059b2da9cb9a" tvg-logo="https://images.pluto.tv/channels/685daaab9029059b2da9cb9a/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Zumbis
+https://jmp2.uk/plu-685daaab9029059b2da9cb9a.m3u8
+#EXTINF:-1 tvg-id="6a7caf2321d112e4a89fb38b" tvg-logo="https://images.pluto.tv/channels/6a7caf2321d112e4a89fb38b/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Criaturas Malditas
+https://jmp2.uk/plu-6a7caf2321d112e4a89fb38b.m3u8
+#EXTINF:-1 tvg-id="6a91ac590c9f5239c28ef0b3" tvg-logo="https://images.pluto.tv/channels/6a91ac590c9f5239c28ef0b3/featuredImage.jpg" group-title="PLUTO TV",Sexta-Feira 13
+https://jmp2.uk/plu-6a91ac590c9f5239c28ef0b3.m3u8
+#EXTINF:-1 tvg-id="61b790b985706b00072cb797" tvg-logo="https://images.pluto.tv/channels/61b790b985706b00072cb797/featuredImage.jpg" group-title="PLUTO TV",Adrenalina Pura TV
+https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
+#EXTINF:-1 tvg-id="66c79a4262e5510008ff68a5" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Filmes Aventura
+https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+#EXTINF:-1 tvg-id="5f171f032cd22e0007f17f3d" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Família
+https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+#EXTINF:-1 tvg-id="5fa991b1f09e020007e78626" tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cine Inspiração
+https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+#EXTINF:-1 tvg-id="5f5a545d0dbf7f0007c09408" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Filmes Nacionais
+https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+#EXTINF:-1 tvg-id="663b9de4f999220008230fa8" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Netmovies
+https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+#EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/featuredImage.jpg" group-title="PLUTO TV",Runtime
+https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
+#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/featuredImage.jpg" group-title="PLUTO TV",Filmelier TV
+https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
+#EXTINF:-1 tvg-id="6a281c0302b6c1c00a1fe570" tvg-logo="https://images.pluto.tv/channels/6a281c0302b6c1c00a1fe570/featuredImage.jpg" group-title="PLUTO TV",MovieSphere by Lionsgate
+https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
+#EXTINF:-1 tvg-id="6474ab5cdc7a760008745008" tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Criminais
+https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
+#EXTINF:-1 tvg-id="63eb9c5351f5d000085e8d7e" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/featuredImage.jpg" group-title="PLUTO TV",CSI: Miami
+https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
+#EXTINF:-1 tvg-id="69fcc8cfb83300b380051794" tvg-logo="https://images.pluto.tv/channels/69fcc8cfb83300b380051794/featuredImage.jpg" group-title="PLUTO TV",Blue Bloods
+https://jmp2.uk/plu-69fcc8cfb83300b380051794.m3u8
+#EXTINF:-1 tvg-id="63eb9fdda995710008991c54" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/featuredImage.jpg" group-title="PLUTO TV",NCIS
+https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+#EXTINF:-1 tvg-id="67f960c5441853fe50e7afc1" tvg-logo="https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/featuredImage.jpg" group-title="PLUTO TV",Numbers
+https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
+#EXTINF:-1 tvg-id="6474ab1da51cb80008bfb5f4" tvg-logo="https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Ação
+https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
+#EXTINF:-1 tvg-id="64ff2d8c6625510008c5a512" tvg-logo="https://images.pluto.tv/channels/64ff2d8c6625510008c5a512/featuredImage.jpg" group-title="PLUTO TV",Rookie Blue
+https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8
+#EXTINF:-1 tvg-id="678aa104680721c77c506746" tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/featuredImage.jpg" group-title="PLUTO TV",The Walking Dead by AMC (720p)
+https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
+#EXTINF:-1 tvg-id="63d2ba2f60bc8f0008981a0e" tvg-logo="https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Sci-Fi
+https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
+#EXTINF:-1 tvg-id="66b3af48d2d50d00083d6936" tvg-logo="https://images.pluto.tv/channels/66b3af48d2d50d00083d6936/featuredImage.jpg" group-title="PLUTO TV",Z Nation
+https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8
+#EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/featuredImage.jpg" group-title="PLUTO TV",A Caçadora de Relíquias
+https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
+#EXTINF:-1 tvg-id="65f060d84e01740008d7421f" tvg-logo="https://images.pluto.tv/channels/65f060d84e01740008d7421f/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Drama
+https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8
+#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Novelescas
+https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8
+#EXTINF:-1 tvg-id="67f9602ee173fa5664fafae8" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/featuredImage.jpg" group-title="PLUTO TV",Charmed: Jovens Bruxas
+https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
+#EXTINF:-1 tvg-id="655e5bc94261ca000810cb17" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Comédia
+https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
+#EXTINF:-1 tvg-id="6a5520691a435d3dfcda8340" tvg-logo="https://images.pluto.tv/channels/6a5520691a435d3dfcda8340/featuredImage.jpg" group-title="PLUTO TV",O Rei do Bairro
+https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8
+#EXTINF:-1 tvg-id="69c71615a8ef5d7f33e7322e" tvg-logo="https://images.pluto.tv/channels/69c71615a8ef5d7f33e7322e/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Séries Família
+https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8
+#EXTINF:-1 tvg-id="5ff768b6a4c8b80008498610" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/featuredImage.jpg" group-title="PLUTO TV",BET Pluto TV
+https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
+#EXTINF:-1 tvg-id="64e501eec630a900088ed0f8" tvg-logo="https://images.pluto.tv/channels/64e501eec630a900088ed0f8/featuredImage.jpg" group-title="PLUTO TV",Clube do Terror
+https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8
+#EXTINF:-1 tvg-id="5f99ac4fded33000078f29ab" tvg-logo="https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Star Trek
+https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
+#EXTINF:-1 tvg-id="69162ad79505d0f3b1ebf07d" tvg-logo="https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/featuredImage.jpg" group-title="PLUTO TV",Jornada nas Estrelas A Nova Geração
+https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8
+#EXTINF:-1 tvg-id="69162af591700f4c4c135c95" tvg-logo="https://images.pluto.tv/channels/69162af591700f4c4c135c95/featuredImage.jpg" group-title="PLUTO TV",Jornada nas Estrelas Deep Space Nine
+https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
+#EXTINF:-1 tvg-id="69162b1ef189e235142b17ab" tvg-logo="https://images.pluto.tv/channels/69162b1ef189e235142b17ab/featuredImage.jpg" group-title="PLUTO TV",Jornada nas Estrelas Voyager
+https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
+#EXTINF:-1 tvg-id="5f1212ad1728050007a523b8" tvg-logo="https://images.pluto.tv/channels/5f1212ad1728050007a523b8/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Retrô
+https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
+#EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/featuredImage.jpg" group-title="PLUTO TV",A Feiticeira
+https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
+#EXTINF:-1 tvg-id="61f1d27a189ed10007b7393e" tvg-logo="https://images.pluto.tv/channels/61f1d27a189ed10007b7393e/featuredImage.jpg" group-title="PLUTO TV",Diff’rent Strokes Arnold
+https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
+#EXTINF:-1 tvg-id="63eb9dc84e83e70008abea92" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/featuredImage.jpg" group-title="PLUTO TV",MacGyver
+https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
+#EXTINF:-1 tvg-id="62052d3b4eeb740007fbe125" tvg-logo="https://images.pluto.tv/channels/62052d3b4eeb740007fbe125/featuredImage.jpg" group-title="PLUTO TV",O Homem que veio do Céu
+https://jmp2.uk/plu-62052d3b4eeb740007fbe125.m3u8
+#EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/featuredImage.jpg" group-title="PLUTO TV",Tokusato
+https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
+#EXTINF:-1 tvg-id="655e5c4d2c46f3000877a54b" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Desenhos Clássicos
+https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+#EXTINF:-1 tvg-id="68b88ae1943f6fb1fb2ad749" tvg-logo="https://images.pluto.tv/channels/68b88ae1943f6fb1fb2ad749/featuredImage.jpg" group-title="PLUTO TV",Os Smurfs
+https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
+#EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/featuredImage.jpg" group-title="PLUTO TV",Inspetor Bugiganga
+https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8
+#EXTINF:-1 tvg-id="677d93f37bffa600080795e7" tvg-logo="https://images.pluto.tv/channels/677d93f37bffa600080795e7/featuredImage.jpg" group-title="PLUTO TV",Popeye
+https://jmp2.uk/plu-677d93f37bffa600080795e7.m3u8
+#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Novelas
+https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
+#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/featuredImage.jpg" group-title="PLUTO TV",Novelíssima
+https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
+#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/featuredImage.jpg" group-title="PLUTO TV",Amor de Aluguel by Noverama TV
+https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
+#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/featuredImage.jpg" group-title="PLUTO TV",Grachi
+https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
+#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/featuredImage.jpg" group-title="PLUTO TV",MasterChef
+https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
+#EXTINF:-1 tvg-id="681110afc188aa63faa147e0" tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/featuredImage.jpg" group-title="PLUTO TV",MasterChef Brasil Profissionais
+https://jmp2.uk/plu-681110afc188aa63faa147e0.m3u8
+#EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/featuredImage.jpg" group-title="PLUTO TV",Mais MasterChef Brasil
+https://jmp2.uk/plu-681111be5e0764e297fb200e.m3u8
+#EXTINF:-1 tvg-id="6647c0b91050b60008390de4" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/featuredImage.jpg" group-title="PLUTO TV",Sony One Shark Tank Brasil (720p)
+https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
+#EXTINF:-1 tvg-id="69fca82395df3283d2b60ef9" tvg-logo="https://images.pluto.tv/channels/69fca82395df3283d2b60ef9/featuredImage.jpg" group-title="PLUTO TV",Topa ou Não Topa EUA
+https://jmp2.uk/plu-69fca82395df3283d2b60ef9.m3u8
+#EXTINF:-1 tvg-id="5f1212fb81e85c00077ae9ef" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/featuredImage.jpg" group-title="PLUTO TV",MTV Pluto TV
+https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
+#EXTINF:-1 tvg-id="6851bdfc9ac48fde5e07f5ae" tvg-logo="https://images.pluto.tv/channels/6851bdfc9ac48fde5e07f5ae/featuredImage.jpg" group-title="PLUTO TV",MTV Reality (720p)
+https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
+#EXTINF:-1 tvg-id="6851bb3426beced4f2f67ee6" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/featuredImage.jpg" group-title="PLUTO TV",MTV Dating
+https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
+#EXTINF:-1 tvg-id="645111f1d8436e00081bb2bd" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/featuredImage.jpg" group-title="PLUTO TV",MTV Rupaul's Drag Race
+https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
+#EXTINF:-1 tvg-id="625463563b8ddc0007134aeb" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/featuredImage.jpg" group-title="PLUTO TV",MTV Shore
+https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
+#EXTINF:-1 tvg-id="61a528267e1b8b0007357920" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/featuredImage.jpg" group-title="PLUTO TV",MTV Com o Ex
+https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
+#EXTINF:-1 tvg-id="620fdc7d8a36fc000710e3ba" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/featuredImage.jpg" group-title="PLUTO TV",MTV Jovens e Mães
+https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
+#EXTINF:-1 tvg-id="626c2a3502d84a0007cec817" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/featuredImage.jpg" group-title="PLUTO TV",MTV Catfish (720p)
+https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
+#EXTINF:-1 tvg-id="5f6108d8cc331900075e98e4" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/featuredImage.jpg" group-title="PLUTO TV",MTV Are you the One?
+https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
+#EXTINF:-1 tvg-id="66a01e07d2d50d0008100d6a" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/featuredImage.jpg" group-title="PLUTO TV",MTV Rocks
+https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
+#EXTINF:-1 tvg-id="68641eb4852dfe78698c3390" tvg-logo="https://images.pluto.tv/channels/68641eb4852dfe78698c3390/featuredImage.jpg" group-title="PLUTO TV",MTV Ridiculousness (720p)
+https://jmp2.uk/plu-68641eb4852dfe78698c3390.m3u8
+#EXTINF:-1 tvg-id="66a01e07d2d50d0008100d6a" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/featuredImage.jpg" group-title="PLUTO TV",MTV Rocks
+https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
+#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/featuredImage.jpg" group-title="PLUTO TV",MTV Classic
+https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+#EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/featuredImage.jpg" group-title="PLUTO TV",MTV Biggest Pop (1080p)
+https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
+#EXTINF:-1 tvg-id="63dac32bda711800088a2ba3" tvg-logo="https://images.pluto.tv/channels/63dac32bda711800088a2ba3/featuredImage.jpg" group-title="PLUTO TV",TikTok Radio Brasil (720p)
+https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
+#EXTINF:-1 tvg-id="604b91e0692f770007d9f33f" tvg-logo="https://images.pluto.tv/channels/604b91e0692f770007d9f33f/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Shows por Stingray (720p)
+https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
+#EXTINF:-1 tvg-id="6a74c036a311e7c50e8c1ba6" tvg-logo="https://images.pluto.tv/channels/6a74c036a311e7c50e8c1ba6/featuredImage.jpg" group-title="PLUTO TV",Stingray Hits Brasileiros
+https://jmp2.uk/plu-6a74c036a311e7c50e8c1ba6.m3u8
+#EXTINF:-1 tvg-id="5f1213ba0ecebc00070e170f" tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Natureza
+https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
+#EXTINF:-1 tvg-id="681ba2ad93d3d19bcab47433" tvg-logo="https://images.pluto.tv/channels/681ba2ad93d3d19bcab47433/featuredImage.jpg" group-title="PLUTO TV",NatureTime (720p)
+https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
+#EXTINF:-1 tvg-id="604a8dedbca75b0007b1c753" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Paisagens por Stingray (720p)
+https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
+#EXTINF:-1 tvg-id="6474aa984cfc2c0008883a92" tvg-logo="https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Animais
+https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
+#EXTINF:-1 tvg-id="6a74c028c1842722eafad356" tvg-logo="https://images.pluto.tv/channels/6a74c028c1842722eafad356/featuredImage.jpg" group-title="PLUTO TV",Stingray Cityscapes
+https://jmp2.uk/plu-6a74c028c1842722eafad356.m3u8
+#EXTINF:-1 tvg-id="5f32d4d9ec194100070c7449" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Vida Real
+https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+#EXTINF:-1 tvg-id="656e2a4b4261ca00083aa99e" tvg-logo="https://images.pluto.tv/channels/656e2a4b4261ca00083aa99e/featuredImage.jpg" group-title="PLUTO TV",Acumuladores Obsessivos
+https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8
+#EXTINF:-1 tvg-id="69fca7fadf0b6d462c0a0ac3" tvg-logo="https://images.pluto.tv/channels/69fca7fadf0b6d462c0a0ac3/featuredImage.jpg" group-title="PLUTO TV",Sobrevivi
+https://jmp2.uk/plu-69fca7fadf0b6d462c0a0ac3.m3u8
+#EXTINF:-1 tvg-id="61bb72a7bf8c520007a8fd27" tvg-logo="https://images.pluto.tv/channels/61bb72a7bf8c520007a8fd27/featuredImage.jpg" group-title="PLUTO TV",Pronto-socorro: Histórias De Emergência
+https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
+#EXTINF:-1 tvg-id="64ad7394798def00087b2bfe" tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Negócio Fechado
+https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
+#EXTINF:-1 tvg-id="6014761dfb91870008ea6463" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Turbo
+https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
+#EXTINF:-1 tvg-id="6298bd10d88ef000073f16b7" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/featuredImage.jpg" group-title="PLUTO TV",Smithsonian Channel Pluto TV
+https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
+#EXTINF:-1 tvg-id="5f1ef1a8cec6be00072a7ac9" tvg-logo="https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/featuredImage.jpg" group-title="PLUTO TV",Pluto TV História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 tvg-id="5fac52f142044f00078e2a51" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Mistérios
+https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
+#EXTINF:-1 tvg-id="6806d65e84f24b70109485fa" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Aliens
+https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
+#EXTINF:-1 tvg-id="620d1512c7986a0007220213" tvg-logo="https://images.pluto.tv/channels/620d1512c7986a0007220213/featuredImage.jpg" group-title="PLUTO TV",Assombrações
+https://jmp2.uk/plu-620d1512c7986a0007220213.m3u8
+#EXTINF:-1 tvg-id="656e2a81954b020008ed17a4" tvg-logo="https://images.pluto.tv/channels/656e2a81954b020008ed17a4/featuredImage.jpg" group-title="PLUTO TV",Estado Paranormal
+https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8
+#EXTINF:-1 tvg-id="656e2a10954b020008ed167c" tvg-logo="https://images.pluto.tv/channels/656e2a10954b020008ed167c/featuredImage.jpg" group-title="PLUTO TV",Caçadores de Óvnis
+https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8
+#EXTINF:-1 tvg-id="5f32cf37c9ff2b00082adbc8" tvg-logo="https://images.pluto.tv/channels/5f32cf37c9ff2b00082adbc8/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Investigação
+https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
+#EXTINF:-1 tvg-id="678fdf9e3de7c8cf948e8824" tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Policial
+https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
+#EXTINF:-1 tvg-id="620d12a82e8ac50007c269c3" tvg-logo="https://images.pluto.tv/channels/620d12a82e8ac50007c269c3/featuredImage.jpg" group-title="PLUTO TV",Os Arquivos do FBI
+https://jmp2.uk/plu-620d12a82e8ac50007c269c3.m3u8
+#EXTINF:-1 tvg-id="638df93ae2f2a3000737c168" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/featuredImage.jpg" group-title="PLUTO TV",Detetives Médicos
+https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
+#EXTINF:-1 tvg-id="62b5c5a064163d0007b2efe6" tvg-logo="https://images.pluto.tv/channels/62b5c5a064163d0007b2efe6/featuredImage.jpg" group-title="PLUTO TV",Mistérios sem Solução
+https://jmp2.uk/plu-62b5c5a064163d0007b2efe6.m3u8
+#EXTINF:-1 tvg-id="679a973a97782f0008ff4bb6" tvg-logo="https://images.pluto.tv/channels/679a973a97782f0008ff4bb6/featuredImage.jpg" group-title="PLUTO TV",Times Brasil | CNBC (720p)
+https://jmp2.uk/plu-679a973a97782f0008ff4bb6.m3u8
+#EXTINF:-1 tvg-id="62310f66d5888f0007534342" tvg-logo="https://images.pluto.tv/channels/62310f66d5888f0007534342/featuredImage.jpg" group-title="PLUTO TV",CBS News (720p)
+https://jmp2.uk/plu-62310f66d5888f0007534342.m3u8
+#EXTINF:-1 tvg-id="666c9c60a7efd40008f552f0" tvg-logo="https://images.pluto.tv/channels/666c9c60a7efd40008f552f0/featuredImage.jpg" group-title="PLUTO TV",BM&C News (720p)
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+#EXTINF:-1 tvg-id="619e6614c9d9650007a2b171" tvg-logo="https://images.pluto.tv/channels/619e6614c9d9650007a2b171/featuredImage.jpg" group-title="PLUTO TV",Euronews Português (720p)
+https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 tvg-id="6102e04e9ab1db0007a980a1" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Record News (720p)
+https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
+#EXTINF:-1 tvg-id="6317ba014d4d040007227f72" tvg-logo="https://images.pluto.tv/channels/6317ba014d4d040007227f72/featuredImage.jpg" group-title="PLUTO TV",Jovem Pan NEWS (720p)
+https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8
+#EXTINF:-1 tvg-id="62e010e6cd663f0007e57dc8" tvg-logo="https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/featuredImage.jpg" group-title="PLUTO TV",TV Cultura (720p)
+https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
+#EXTINF:-1 tvg-id="64b9370b409629000802d32b" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Canal UOL (720p)
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+#EXTINF:-1 tvg-id="698392af0cca0cc3458666ab" tvg-logo="https://images.pluto.tv/channels/698392af0cca0cc3458666ab/featuredImage.jpg" group-title="PLUTO TV",Adoro Cinema
+https://jmp2.uk/plu-698392af0cca0cc3458666ab.m3u8
+#EXTINF:-1 tvg-id="5f32d2db0af67400077f29c4" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/featuredImage.jpg" group-title="PLUTO TV",Top Barça
+https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
+#EXTINF:-1 tvg-id="66997e8d3a4ad20008e50be9" tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/featuredImage.jpg" group-title="PLUTO TV",FIFA+
+https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
+#EXTINF:-1 tvg-id="67813f3162bf016db944c9ab" tvg-logo="https://images.pluto.tv/channels/67813f3162bf016db944c9ab/featuredImage.jpg" group-title="PLUTO TV",Red Bull TV
+https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8
+#EXTINF:-1 tvg-id="63dac28760bc8f0008a7654b" tvg-logo="https://images.pluto.tv/channels/63dac28760bc8f0008a7654b/featuredImage.jpg" group-title="PLUTO TV",Realmadrid TV (720p)
+https://jmp2.uk/plu-63dac28760bc8f0008a7654b.m3u8
+#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/featuredImage.jpg" group-title="PLUTO TV",Top Barça
+https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
+#EXTINF:-1 tvg-id="65a6818c7bdc8d0008457b21" tvg-logo="https://images.pluto.tv/channels/65a6818c7bdc8d0008457b21/featuredImage.jpg" group-title="PLUTO TV",RACER Brasil (720p)
+https://jmp2.uk/plu-65a6818c7bdc8d0008457b21.m3u8
+#EXTINF:-1 tvg-id="69a20556814d27f4ae630a92" tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/featuredImage.jpg" group-title="PLUTO TV",Pluto UFC
+https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
+#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/featuredImage.jpg" group-title="PLUTO TV",SFT Combat (720p)
+https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
+#EXTINF:-1 tvg-id="64df7ab4dfa32400083c517b" tvg-logo="https://images.pluto.tv/channels/64df7ab4dfa32400083c517b/featuredImage.jpg" group-title="PLUTO TV",DAZN Combat
+https://jmp2.uk/plu-64df7ab4dfa32400083c517b.m3u8
+#EXTINF:-1 tvg-id="64f6180130ab3300083d896b" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/featuredImage.jpg" group-title="PLUTO TV",PFL MMA
+https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="63eba66da8b2270008436b10" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/featuredImage.jpg" group-title="PLUTO TV",World Poker Tour
+https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
+#EXTINF:-1 tvg-id="65df71008b24c80008f04281" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/featuredImage.jpg" group-title="PLUTO TV",South Park: Coleção Cartman
+https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
+#EXTINF:-1 tvg-id="65df704366eec8000898e32f" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/featuredImage.jpg" group-title="PLUTO TV",South Park: Coleção Kenny
+https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
+#EXTINF:-1 tvg-id="65df713dec9fda0008b7a81d" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/featuredImage.jpg" group-title="PLUTO TV",South Park: Coleção Kyle
+https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
+#EXTINF:-1 tvg-id="65df70b0f7f0af0008c3b316" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/featuredImage.jpg" group-title="PLUTO TV",South Park: Coleção Stan
+https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
+#EXTINF:-1 tvg-id="609ae66b359b270007869ff1" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/featuredImage.jpg" group-title="PLUTO TV",Comedy Central South Park
+https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
+#EXTINF:-1 tvg-id="69fca7dd2387729708faa32c" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/featuredImage.jpg" group-title="PLUTO TV",Mr Bean
+https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8
+#EXTINF:-1 tvg-id="5f357e91b18f0b00073583d2" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/featuredImage.jpg" group-title="PLUTO TV",Comedy Central Pluto TV
+https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
+#EXTINF:-1 tvg-id="69440d0611f6c6384ab78306" tvg-logo="https://images.pluto.tv/channels/69440d0611f6c6384ab78306/featuredImage.jpg" group-title="PLUTO TV",PortaTV
+https://jmp2.uk/plu-69440d0611f6c6384ab78306.m3u8
+#EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://images.pluto.tv/channels/67802a22a5d8215f99dcee30/featuredImage.jpg" group-title="PLUTO TV",Pegadinhas Just for Laughs (720p)
+https://jmp2.uk/plu-67802a22a5d8215f99dcee30.m3u8
+#EXTINF:-1 tvg-id="5f5141c1605ddf000748eb1b" tvg-logo="https://images.pluto.tv/channels/5f5141c1605ddf000748eb1b/featuredImage.jpg" group-title="PLUTO TV",FailArmy
+https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
+#EXTINF:-1 tvg-id="5f515ebac01c0f00080e8439" tvg-logo="https://images.pluto.tv/channels/5f515ebac01c0f00080e8439/featuredImage.jpg" group-title="PLUTO TV",The Pet Collective (720p)
+https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
+#EXTINF:-1 tvg-id="66a7d0e0cd0d310008448610" tvg-logo="https://images.pluto.tv/channels/66a7d0e0cd0d310008448610/featuredImage.jpg" group-title="PLUTO TV",Salon Line
+https://jmp2.uk/plu-66a7d0e0cd0d310008448610.m3u8
+#EXTINF:-1 tvg-id="5f32d432d612e50007e56133" tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Viagens
+https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
+#EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/featuredImage.jpg" group-title="PLUTO TV",Homeful (720p)
+https://jmp2.uk/plu-67603668f433320008760af1.m3u8
+#EXTINF:-1 tvg-id="5f1ef23020a5ac0007e5e8ea" tvg-logo="https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Cozinha
+https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
+#EXTINF:-1 tvg-id="633ee9ba83c08f00076b60a6" tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/featuredImage.jpg" group-title="PLUTO TV",Pluto TV KFOOD
+https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
+#EXTINF:-1 tvg-id="5fd1419a3b4f4b000773ba85" tvg-logo="https://images.pluto.tv/channels/5fd1419a3b4f4b000773ba85/featuredImage.jpg" group-title="PLUTO TV",Tastemade (720p)
+https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
+#EXTINF:-1 tvg-id="68b88821e542386ab0bf5bef" tvg-logo="https://images.pluto.tv/channels/68b88821e542386ab0bf5bef/featuredImage.jpg" group-title="PLUTO TV",Tastemade Casa (720p)
+https://jmp2.uk/plu-68b88821e542386ab0bf5bef.m3u8
+#EXTINF:-1 tvg-id="68b8875777201ec428d9eaa5" tvg-logo="https://images.pluto.tv/channels/68b8875777201ec428d9eaa5/featuredImage.jpg" group-title="PLUTO TV",Tastemade Viagem (720p)
+https://jmp2.uk/plu-68b8875777201ec428d9eaa5.m3u8
+#EXTINF:-1 tvg-id="5f12136385bccc00070142ed" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Anime
+https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
+#EXTINF:-1 tvg-id="604b79c558393100078faeef" tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Anime Ação
+https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
+#EXTINF:-1 tvg-id="687007a8ee4155e89a8f6d67" tvg-logo="https://images.pluto.tv/channels/687007a8ee4155e89a8f6d67/featuredImage.jpg" group-title="PLUTO TV",Pokémon
+https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
+#EXTINF:-1 tvg-id="5f6df5a173d7340007c559f7" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/featuredImage.jpg" group-title="PLUTO TV",Naruto
+https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
+#EXTINF:-1 tvg-id="64c92f965580090008084968" tvg-logo="https://images.pluto.tv/channels/64c92f965580090008084968/featuredImage.jpg" group-title="PLUTO TV",Naruto Shippuden
+https://jmp2.uk/plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 tvg-id="656f389c3944b60008e5bdab" tvg-logo="https://images.pluto.tv/channels/656f389c3944b60008e5bdab/featuredImage.jpg" group-title="PLUTO TV",Boruto: Naruto Next Generations
+https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
+#EXTINF:-1 tvg-id="65d9167818036500080e8780" tvg-logo="https://images.pluto.tv/channels/65d9167818036500080e8780/featuredImage.jpg" group-title="PLUTO TV",Hunter x Hunter
+https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
+#EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/featuredImage.jpg" group-title="PLUTO TV",Death Note
+https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
+#EXTINF:-1 tvg-id="66c7982f6838ee00085f0d24" tvg-logo="https://images.pluto.tv/channels/66c7982f6838ee00085f0d24/featuredImage.jpg" group-title="PLUTO TV",JoJo’s Bizarre Adventure
+https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8
+#EXTINF:-1 tvg-id="63988c2750108d00072e2686" tvg-logo="https://images.pluto.tv/channels/63988c2750108d00072e2686/featuredImage.jpg" group-title="PLUTO TV",Super Onze
+https://jmp2.uk/plu-63988c2750108d00072e2686.m3u8
+#EXTINF:-1 tvg-id="63988a50be012600070f5db3" tvg-logo="https://images.pluto.tv/channels/63988a50be012600070f5db3/featuredImage.jpg" group-title="PLUTO TV",Yu-Gi-Oh
+https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
+#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/featuredImage.jpg" group-title="PLUTO TV",Beyblade
+https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
+#EXTINF:-1 tvg-id="66b26681d2d50d00083abe8b" tvg-logo="https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/featuredImage.jpg" group-title="PLUTO TV",Inuyasha
+https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
+#EXTINF:-1 tvg-id="624b1c8d4321e200073ee421" tvg-logo="https://images.pluto.tv/channels/624b1c8d4321e200073ee421/featuredImage.jpg" group-title="PLUTO TV",One Piece
+https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
+#EXTINF:-1 tvg-id="64c815e8a1c6130008fef928" tvg-logo="https://images.pluto.tv/channels/64c815e8a1c6130008fef928/featuredImage.jpg" group-title="PLUTO TV",Pluto Anime Fest Ubisoft (720p)
+https://jmp2.uk/plu-64c815e8a1c6130008fef928.m3u8
+#EXTINF:-1 tvg-id="5f12141b146d760007934ea7" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Junior
+https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="5f1214a637c6fd00079c652f" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Kids
+https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
+#EXTINF:-1 tvg-id="66c8cae7fed35b0008580ec0" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/featuredImage.jpg" group-title="PLUTO TV",Pluto TV Kids Club
+https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 tvg-id="5f997e44949bc70007a6941e" tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/featuredImage.jpg" group-title="PLUTO TV",Turma da Mônica (720p)
+https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
+#EXTINF:-1 tvg-id="5f5c216df68f920007888315" tvg-logo="https://images.pluto.tv/channels/5f5c216df68f920007888315/featuredImage.jpg" group-title="PLUTO TV",O Reino Infantil
+https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
+#EXTINF:-1 tvg-id="63221bafdc6e110007b50270" tvg-logo="https://images.pluto.tv/channels/63221bafdc6e110007b50270/featuredImage.jpg" group-title="PLUTO TV",Oggy e as Baratas Tontas
+https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
+#EXTINF:-1 tvg-id="63eba189c111bc0008ff59c5" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/featuredImage.jpg" group-title="PLUTO TV",Moranguinho
+https://jmp2.uk/plu-63eba189c111bc0008ff59c5.m3u8
+#EXTINF:-1 tvg-id="62d969fd8451a30007f0fd94" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/featuredImage.jpg" group-title="PLUTO TV",Cocoricó
+https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
+#EXTINF:-1 tvg-id="63da6bcd60bc8f0008a5d364" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/featuredImage.jpg" group-title="PLUTO TV",Baby Shark TV
+https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
+#EXTINF:-1 tvg-id="5f4fb4cf605ddf000748e16f" tvg-logo="https://images.pluto.tv/channels/5f4fb4cf605ddf000748e16f/featuredImage.jpg" group-title="PLUTO TV",Babyfirst
+https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
+#EXTINF:-1 tvg-id="64e50055286f6b000838c067" tvg-logo="https://images.pluto.tv/channels/64e50055286f6b000838c067/featuredImage.jpg" group-title="PLUTO TV",Teletubbies
+https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8
+#EXTINF:-1 tvg-id="645951c0e94c38000802d2cb" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/featuredImage.jpg" group-title="PLUTO TV",Nickelodeon Toons
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
+#EXTINF:-1 tvg-id="6824ce10c5d53e1351ceb8d1" tvg-logo="https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/featuredImage.jpg" group-title="PLUTO TV",Nickelodeon Clássico (720p)
+https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
+#EXTINF:-1 tvg-id="62545c0b002f4b0007688b61" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/featuredImage.jpg" group-title="PLUTO TV",Bob Esponja Calça Quadrada (720p)
+https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 tvg-id="63221e41af69b500076f84e7" tvg-logo="https://images.pluto.tv/channels/63221e41af69b500076f84e7/featuredImage.jpg" group-title="PLUTO TV",Os Padrinhos Mágicos
+https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
+#EXTINF:-1 tvg-id="63dd5c904e83e700088fb68a" tvg-logo="https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/featuredImage.jpg" group-title="PLUTO TV",As Tartarugas Ninja (720p)
+https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
+#EXTINF:-1 tvg-id="6759eeb1bd523200083b4f29" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/featuredImage.jpg" group-title="PLUTO TV",Avatar: A lenda de Aang
+https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
+#EXTINF:-1 tvg-id="6824ce95f09106f4b18f4114" tvg-logo="https://images.pluto.tv/channels/6824ce95f09106f4b18f4114/featuredImage.jpg" group-title="PLUTO TV",Nick Jr. Club (720p)
+https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
+#EXTINF:-1 tvg-id="60f5fabf0721880007cd50e3" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/featuredImage.jpg" group-title="PLUTO TV",Nickelodeon Teen (720p)
+https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
+#EXTINF:-1 tvg-id="620ff46e0a576e0007dc2f89" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/featuredImage.jpg" group-title="PLUTO TV",Nickelodeon iCarly
+https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
+#EXTINF:-1 tvg-id="5ffcc5130fd98c0007f2e216" tvg-logo="https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/featuredImage.jpg" group-title="PLUTO TV",Kenan & Kel
+https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 01: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955684.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 02: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955685.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 03: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955686.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 04: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955687.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 05: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955688.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 06: A Fazenda
+http://airloo.click:8880/live/20264972071740/185660543698/955689.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 07: A Fazenda Mosaico
+http://airloo.click:8880/live/20264972071740/185660543698/955690.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/a&e.png" group-title="Canais | Filmes e Séries",A&E FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955691.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/a&e.png" group-title="Canais | Filmes e Séries",A&E HD
+http://airloo.click:8880/live/20264972071740/185660543698/955692.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/a&e.png" group-title="Canais | Filmes e Séries",A&E SD
+http://airloo.click:8880/live/20264972071740/185660543698/955693.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcchannel.png" group-title="Canais | Filmes e Séries",AMC FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955694.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcchannel.png" group-title="Canais | Filmes e Séries",AMC HD
+http://airloo.click:8880/live/20264972071740/185660543698/955695.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcchannel.png" group-title="Canais | Filmes e Séries",AMC SD
+http://airloo.click:8880/live/20264972071740/185660543698/955696.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/axn.png" group-title="Canais | Filmes e Séries",AXN FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955697.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/axn.png" group-title="Canais | Filmes e Séries",AXN HD
+http://airloo.click:8880/live/20264972071740/185660543698/955698.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/axn.png" group-title="Canais | Filmes e Séries",AXN SD
+http://airloo.click:8880/live/20264972071740/185660543698/955699.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonychannel.png" group-title="Canais | Filmes e Séries",CANAL SONY FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955700.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonychannel.png" group-title="Canais | Filmes e Séries",CANAL SONY HD
+http://airloo.click:8880/live/20264972071740/185660543698/955701.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonychannel.png" group-title="Canais | Filmes e Séries",CANAL SONY SD
+http://airloo.click:8880/live/20264972071740/185660543698/955702.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinemax.png" group-title="Canais | Filmes e Séries",CINEMAX FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955703.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinemax.png" group-title="Canais | Filmes e Séries",CINEMAX HD
+http://airloo.click:8880/live/20264972071740/185660543698/955704.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinemax.png" group-title="Canais | Filmes e Séries",CINEMAX SD
+http://airloo.click:8880/live/20264972071740/185660543698/955705.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/megapix.png" group-title="Canais | Filmes e Séries",MEGAPIX FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955706.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/megapix.png" group-title="Canais | Filmes e Séries",MEGAPIX HD
+http://airloo.click:8880/live/20264972071740/185660543698/955707.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/megapix.png" group-title="Canais | Filmes e Séries",MEGAPIX SD
+http://airloo.click:8880/live/20264972071740/185660543698/955708.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcseries.png" group-title="Canais | Filmes e Séries",AMC SERIES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955709.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcseries.png" group-title="Canais | Filmes e Séries",AMC SERIES HD
+http://airloo.click:8880/live/20264972071740/185660543698/955710.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/amcseries.png" group-title="Canais | Filmes e Séries",AMC SERIES SD
+http://airloo.click:8880/live/20264972071740/185660543698/955711.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/space.png" group-title="Canais | Filmes e Séries",SPACE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955712.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/space.png" group-title="Canais | Filmes e Séries",SPACE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955713.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/space.png" group-title="Canais | Filmes e Séries",SPACE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955714.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonymovies.png" group-title="Canais | Filmes e Séries",SONY MOVIES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955715.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonymovies.png" group-title="Canais | Filmes e Séries",SONY MOVIES HD
+http://airloo.click:8880/live/20264972071740/185660543698/955716.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sonymovies.png" group-title="Canais | Filmes e Séries",SONY MOVIES SD
+http://airloo.click:8880/live/20264972071740/185660543698/955717.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/studiouniversal.png" group-title="Canais | Filmes e Séries",STUDIO UNIVERSAL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955718.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/studiouniversal.png" group-title="Canais | Filmes e Séries",STUDIO UNIVERSAL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955719.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/studiouniversal.png" group-title="Canais | Filmes e Séries",STUDIO UNIVERSAL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955720.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/usa.png" group-title="Canais | Filmes e Séries",USA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955721.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/usa.png" group-title="Canais | Filmes e Séries",USA HD
+http://airloo.click:8880/live/20264972071740/185660543698/955722.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/usa.png" group-title="Canais | Filmes e Séries",USA SD
+http://airloo.click:8880/live/20264972071740/185660543698/955723.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcm.png" group-title="Canais | Filmes e Séries",TCM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955724.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tnt.png" group-title="Canais | Filmes e Séries",TNT FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955725.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tnt.png" group-title="Canais | Filmes e Séries",TNT HD
+http://airloo.click:8880/live/20264972071740/185660543698/955726.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tnt.png" group-title="Canais | Filmes e Séries",TNT SD
+http://airloo.click:8880/live/20264972071740/185660543698/955727.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntseries.png" group-title="Canais | Filmes e Séries",TNT SÉRIES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955728.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntseries.png" group-title="Canais | Filmes e Séries",TNT SÉRIES HD
+http://airloo.click:8880/live/20264972071740/185660543698/955729.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntseries.png" group-title="Canais | Filmes e Séries",TNT SÉRIES SD
+http://airloo.click:8880/live/20264972071740/185660543698/955730.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntnovelas.png" group-title="Canais | Filmes e Séries",TNT NOVELAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955731.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntnovelas.png" group-title="Canais | Filmes e Séries",TNT NOVELAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955732.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tntnovelas.png" group-title="Canais | Filmes e Séries",TNT NOVELAS SD
+http://airloo.click:8880/live/20264972071740/185660543698/955733.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/universalchannel.png" group-title="Canais | Filmes e Séries",UNIVERSAL CHANNEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955734.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/universalchannel.png" group-title="Canais | Filmes e Séries",UNIVERSAL CHANNEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955735.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/universalchannel.png" group-title="Canais | Filmes e Séries",UNIVERSAL CHANNEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955736.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/warnerchannel.png" group-title="Canais | Filmes e Séries",WARNER CHANNEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955743.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/warnerchannel.png" group-title="Canais | Filmes e Séries",WARNER CHANNEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955744.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/warnerchannel.png" group-title="Canais | Filmes e Séries",WARNER CHANNEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955745.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcaction.png" group-title="Canais | Telecine",TELECINE ACTION FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955746.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcaction.png" group-title="Canais | Telecine",TELECINE ACTION HD
+http://airloo.click:8880/live/20264972071740/185660543698/955747.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcaction.png" group-title="Canais | Telecine",TELECINE ACTION SD
+http://airloo.click:8880/live/20264972071740/185660543698/955748.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tccult.png" group-title="Canais | Telecine",TELECINE CULT FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955749.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tccult.png" group-title="Canais | Telecine",TELECINE CULT HD
+http://airloo.click:8880/live/20264972071740/185660543698/955750.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tccult.png" group-title="Canais | Telecine",TELECINE CULT SD
+http://airloo.click:8880/live/20264972071740/185660543698/955751.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcfun.png" group-title="Canais | Telecine",TELECINE FUN FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955752.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcfun.png" group-title="Canais | Telecine",TELECINE FUN HD
+http://airloo.click:8880/live/20264972071740/185660543698/955753.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcfun.png" group-title="Canais | Telecine",TELECINE FUN SD
+http://airloo.click:8880/live/20264972071740/185660543698/955754.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpipoca.png" group-title="Canais | Telecine",TELECINE PIPOCA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955755.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpipoca.png" group-title="Canais | Telecine",TELECINE PIPOCA HD
+http://airloo.click:8880/live/20264972071740/185660543698/955756.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpipoca.png" group-title="Canais | Telecine",TELECINE PIPOCA SD
+http://airloo.click:8880/live/20264972071740/185660543698/955757.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpremium.png" group-title="Canais | Telecine",TELECINE PREMIUM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955758.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpremium.png" group-title="Canais | Telecine",TELECINE PREMIUM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955759.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tcpremium.png" group-title="Canais | Telecine",TELECINE PREMIUM SD
+http://airloo.click:8880/live/20264972071740/185660543698/955760.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tctouch.png" group-title="Canais | Telecine",TELECINE TOUCH FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955761.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tctouch.png" group-title="Canais | Telecine",TELECINE TOUCH HD
+http://airloo.click:8880/live/20264972071740/185660543698/955762.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tctouch.png" group-title="Canais | Telecine",TELECINE TOUCH SD
+http://airloo.click:8880/live/20264972071740/185660543698/955763.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo.png" group-title="Canais | HBO",HBO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955764.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo.png" group-title="Canais | HBO",HBO HD
+http://airloo.click:8880/live/20264972071740/185660543698/955765.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo.png" group-title="Canais | HBO",HBO SD
+http://airloo.click:8880/live/20264972071740/185660543698/955766.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo2.png" group-title="Canais | HBO",HBO 2 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955767.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo2.png" group-title="Canais | HBO",HBO 2 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955768.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbo2.png" group-title="Canais | HBO",HBO 2 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955769.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbofamily.png" group-title="Canais | HBO",HBO FAMILY FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955770.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbofamily.png" group-title="Canais | HBO",HBO FAMILY HD
+http://airloo.click:8880/live/20264972071740/185660543698/955771.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbofamily.png" group-title="Canais | HBO",HBO FAMILY SD
+http://airloo.click:8880/live/20264972071740/185660543698/955772.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboplus.png" group-title="Canais | HBO",HBO+ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955773.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboplus.png" group-title="Canais | HBO",HBO+ HD
+http://airloo.click:8880/live/20264972071740/185660543698/955774.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboplus.png" group-title="Canais | HBO",HBO+ SD
+http://airloo.click:8880/live/20264972071740/185660543698/955775.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomundi.png" group-title="Canais | HBO",HBO MUNDI FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955776.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomundi.png" group-title="Canais | HBO",HBO MUNDI HD
+http://airloo.click:8880/live/20264972071740/185660543698/955777.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomundi.png" group-title="Canais | HBO",HBO MUNDI SD
+http://airloo.click:8880/live/20264972071740/185660543698/955778.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbopop.png" group-title="Canais | HBO",HBO POP FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955779.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbopop.png" group-title="Canais | HBO",HBO POP HD
+http://airloo.click:8880/live/20264972071740/185660543698/955780.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbopop.png" group-title="Canais | HBO",HBO POP SD
+http://airloo.click:8880/live/20264972071740/185660543698/955781.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbosignature.png" group-title="Canais | HBO",HBO SIGNATURE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955782.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbosignature.png" group-title="Canais | HBO",HBO SIGNATURE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955783.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbosignature.png" group-title="Canais | HBO",HBO SIGNATURE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955784.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboxtreme.png" group-title="Canais | HBO",HBO XTREME FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955785.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboxtreme.png" group-title="Canais | HBO",HBO XTREME HD
+http://airloo.click:8880/live/20264972071740/185660543698/955786.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hboxtreme.png" group-title="Canais | HBO",HBO XTREME SD
+http://airloo.click:8880/live/20264972071740/185660543698/955787.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 01
+http://airloo.click:8880/live/20264972071740/185660543698/955788.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 02
+http://airloo.click:8880/live/20264972071740/185660543698/955789.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 03
+http://airloo.click:8880/live/20264972071740/185660543698/955790.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 04
+http://airloo.click:8880/live/20264972071740/185660543698/955791.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 05
+http://airloo.click:8880/live/20264972071740/185660543698/955792.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 06
+http://airloo.click:8880/live/20264972071740/185660543698/955793.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 07
+http://airloo.click:8880/live/20264972071740/185660543698/955794.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 08
+http://airloo.click:8880/live/20264972071740/185660543698/955795.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 09
+http://airloo.click:8880/live/20264972071740/185660543698/955796.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cinesky.png" group-title="Canais | Filmes Exclusivos",CINE SKY 10
+http://airloo.click:8880/live/20264972071740/185660543698/955797.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/animalplanet.png" group-title="Canais | Documentários",ANIMAL PLANET FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955798.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/animalplanet.png" group-title="Canais | Documentários",ANIMAL PLANET HD
+http://airloo.click:8880/live/20264972071740/185660543698/955799.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/animalplanet.png" group-title="Canais | Documentários",ANIMAL PLANET SD
+http://airloo.click:8880/live/20264972071740/185660543698/955800.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/historychannel.png" group-title="Canais | Documentários",HISTORY CHANNEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955801.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/historychannel.png" group-title="Canais | Documentários",HISTORY CHANNEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955802.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/historychannel.png" group-title="Canais | Documentários",HISTORY CHANNEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955803.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/history2.png" group-title="Canais | Documentários",H2 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955804.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/history2.png" group-title="Canais | Documentários",H2 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955805.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/history2.png" group-title="Canais | Documentários",H2 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955806.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hgtv.png" group-title="Canais | Documentários",HGTV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955807.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hgtv.png" group-title="Canais | Documentários",HGTV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955808.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hgtv.png" group-title="Canais | Documentários",HGTV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955809.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryid.png" group-title="Canais | Documentários",ID FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955810.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryid.png" group-title="Canais | Documentários",ID HD
+http://airloo.click:8880/live/20264972071740/185660543698/955811.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryid.png" group-title="Canais | Documentários",ID SD
+http://airloo.click:8880/live/20264972071740/185660543698/955812.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverychannel.png" group-title="Canais | Discovery",DISCOVERY CHANNEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955813.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverychannel.png" group-title="Canais | Discovery",DISCOVERY CHANNEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955814.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverychannel.png" group-title="Canais | Discovery",DISCOVERY CHANNEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955815.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryh&h.png" group-title="Canais | Discovery",DISCOVERY H&H FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955816.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryh&h.png" group-title="Canais | Discovery",DISCOVERY H&H HD
+http://airloo.click:8880/live/20264972071740/185660543698/955817.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryh&h.png" group-title="Canais | Discovery",DISCOVERY H&H SD
+http://airloo.click:8880/live/20264972071740/185660543698/955818.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryscience.png" group-title="Canais | Discovery",DISCOVERY SCIENCE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955819.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryscience.png" group-title="Canais | Discovery",DISCOVERY SCIENCE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955820.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryscience.png" group-title="Canais | Discovery",DISCOVERY SCIENCE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955821.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverytheater.png" group-title="Canais | Discovery",DISCOVERY THEATER FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955822.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverytheater.png" group-title="Canais | Discovery",DISCOVERY THEATER HD
+http://airloo.click:8880/live/20264972071740/185660543698/955823.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverytheater.png" group-title="Canais | Discovery",DISCOVERY THEATER SD
+http://airloo.click:8880/live/20264972071740/185660543698/955824.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryturbo.png" group-title="Canais | Discovery",DISCOVERY TURBO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955825.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryturbo.png" group-title="Canais | Discovery",DISCOVERY TURBO HD
+http://airloo.click:8880/live/20264972071740/185660543698/955826.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryturbo.png" group-title="Canais | Discovery",DISCOVERY TURBO SD
+http://airloo.click:8880/live/20264972071740/185660543698/955827.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryworld.png" group-title="Canais | Discovery",DISCOVERY WORLD FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955828.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryworld.png" group-title="Canais | Discovery",DISCOVERY WORLD HD
+http://airloo.click:8880/live/20264972071740/185660543698/955829.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoveryworld.png" group-title="Canais | Discovery",DISCOVERY WORLD SD
+http://airloo.click:8880/live/20264972071740/185660543698/955830.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/arte1.png" group-title="Canais | Variedades",ARTE1 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955831.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/arte1.png" group-title="Canais | Variedades",ARTE1 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955832.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/arte1.png" group-title="Canais | Variedades",ARTE1 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955833.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/adultswim.png" group-title="Canais | Variedades",ADULT SWIM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955834.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/adultswim.png" group-title="Canais | Variedades",ADULT SWIM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955835.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/adultswim.png" group-title="Canais | Variedades",ADULT SWIM SD
+http://airloo.click:8880/live/20264972071740/185660543698/955836.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalbrasil.png" group-title="Canais | Variedades",CANAL BRASIL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955837.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalbrasil.png" group-title="Canais | Variedades",CANAL BRASIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955838.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalbrasil.png" group-title="Canais | Variedades",CANAL BRASIL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955839.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/curta!.png" group-title="Canais | Variedades",CURTA! FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955840.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/curta!.png" group-title="Canais | Variedades",CURTA! HD
+http://airloo.click:8880/live/20264972071740/185660543698/955841.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/curta!.png" group-title="Canais | Variedades",CURTA! SD
+http://airloo.click:8880/live/20264972071740/185660543698/955842.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canaloff.png" group-title="Canais | Variedades",CANAL OFF FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955843.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canaloff.png" group-title="Canais | Variedades",CANAL OFF HD
+http://airloo.click:8880/live/20264972071740/185660543698/955844.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canaloff.png" group-title="Canais | Variedades",CANAL OFF SD
+http://airloo.click:8880/live/20264972071740/185660543698/955845.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dogtv.png" group-title="Canais | Variedades",DOGTV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955846.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dogtv.png" group-title="Canais | Variedades",DOGTV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955847.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dogtv.png" group-title="Canais | Variedades",DOGTV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955848.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/e!.png" group-title="Canais | Variedades",E! FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955849.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/e!.png" group-title="Canais | Variedades",E! HD
+http://airloo.click:8880/live/20264972071740/185660543698/955850.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/e!.png" group-title="Canais | Variedades",E! SD
+http://airloo.click:8880/live/20264972071740/185660543698/955851.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/fashiontv.png" group-title="Canais | Variedades",FASHION TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955852.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/film&arts.png" group-title="Canais | Variedades",FILM&ARTS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955853.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/film&arts.png" group-title="Canais | Variedades",FILM&ARTS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955854.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/film&arts.png" group-title="Canais | Variedades",FILM&ARTS SD
+http://airloo.click:8880/live/20264972071740/185660543698/955855.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/fishtv.png" group-title="Canais | Variedades",FISH TV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955856.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/fishtv.png" group-title="Canais | Variedades",FISH TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955857.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/fishtv.png" group-title="Canais | Variedades",FISH TV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955858.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foodnetwork.png" group-title="Canais | Variedades",FOOD NETWORK FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955859.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foodnetwork.png" group-title="Canais | Variedades",FOOD NETWORK HD
+http://airloo.click:8880/live/20264972071740/185660543698/955860.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foodnetwork.png" group-title="Canais | Variedades",FOOD NETWORK SD
+http://airloo.click:8880/live/20264972071740/185660543698/955861.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gnt.png" group-title="Canais | Variedades",GNT FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955862.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gnt.png" group-title="Canais | Variedades",GNT HD
+http://airloo.click:8880/live/20264972071740/185660543698/955863.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gnt.png" group-title="Canais | Variedades",GNT SD
+http://airloo.click:8880/live/20264972071740/185660543698/955864.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/lifetime.png" group-title="Canais | Variedades",LIFETIME FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955865.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/lifetime.png" group-title="Canais | Variedades",LIFETIME HD
+http://airloo.click:8880/live/20264972071740/185660543698/955866.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/lifetime.png" group-title="Canais | Variedades",LIFETIME SD
+http://airloo.click:8880/live/20264972071740/185660543698/955867.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/modoviagem.png" group-title="Canais | Variedades",MODO VIAGEM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955868.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/modoviagem.png" group-title="Canais | Variedades",MODO VIAGEM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955869.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/modoviagem.png" group-title="Canais | Variedades",MODO VIAGEM SD
+http://airloo.click:8880/live/20264972071740/185660543698/955870.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tlc.png" group-title="Canais | Variedades",TLC FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955871.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tlc.png" group-title="Canais | Variedades",TLC HD
+http://airloo.click:8880/live/20264972071740/185660543698/955872.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tlc.png" group-title="Canais | Variedades",TLC SD
+http://airloo.click:8880/live/20264972071740/185660543698/955873.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tbc.png" group-title="Canais | Variedades",TRIP BRASIL CHANNEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955874.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tbc.png" group-title="Canais | Variedades",TRIP BRASIL CHANNEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955875.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tbc.png" group-title="Canais | Variedades",TRIP BRASIL CHANNEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955876.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tracebrazuca.png" group-title="Canais | Variedades",TRACE BRAZUCA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955877.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tracebrazuca.png" group-title="Canais | Variedades",TRACE BRAZUCA HD
+http://airloo.click:8880/live/20264972071740/185660543698/955878.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tracebrazuca.png" group-title="Canais | Variedades",TRACE BRAZUCA SD
+http://airloo.click:8880/live/20264972071740/185660543698/955879.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/travelboxbrazil.png" group-title="Canais | Variedades",TRAVEL BOX BRAZIL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955880.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/travelboxbrazil.png" group-title="Canais | Variedades",TRAVEL BOX BRAZIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/955881.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/travelboxbrazil.png" group-title="Canais | Variedades",TRAVEL BOX BRAZIL SD
+http://airloo.click:8880/live/20264972071740/185660543698/955882.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tv5monde.png" group-title="Canais | Variedades",TV5 MONDE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955883.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tv5monde.png" group-title="Canais | Variedades",TV5 MONDE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955884.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tv5monde.png" group-title="Canais | Variedades",TV5 MONDE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955885.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sabor&arte.png" group-title="Canais | Variedades",SABOR & ARTE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955886.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sabor&arte.png" group-title="Canais | Variedades",SABOR & ARTE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955887.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sabor&arte.png" group-title="Canais | Variedades",SABOR & ARTE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955888.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplaynovelas.png" group-title="Canais | Variedades",GLOBOPLAY NOVELAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955889.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplaynovelas.png" group-title="Canais | Variedades",GLOBOPLAY NOVELAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955890.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplaynovelas.png" group-title="Canais | Variedades",GLOBOPLAY NOVELAS SD
+http://airloo.click:8880/live/20264972071740/185660543698/955891.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/woohoo.png" group-title="Canais | Variedades",CANAL WOOHOO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955892.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/woohoo.png" group-title="Canais | Variedades",CANAL WOOHOO HD
+http://airloo.click:8880/live/20264972071740/185660543698/955893.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/woohoo.png" group-title="Canais | Variedades",CANAL WOOHOO SD
+http://airloo.click:8880/live/20264972071740/185660543698/955894.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/babytv.png" group-title="Canais | Kids",BABYTV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955895.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/babytv.png" group-title="Canais | Kids",BABYTV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955896.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonito.png" group-title="Canais | Kids",CARTOONITO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955897.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonito.png" group-title="Canais | Kids",CARTOONITO HD
+http://airloo.click:8880/live/20264972071740/185660543698/955898.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonito.png" group-title="Canais | Kids",CARTOONITO SD
+http://airloo.click:8880/live/20264972071740/185660543698/955899.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonnetwork.png" group-title="Canais | Kids",CARTOON NETWORK FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955900.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonnetwork.png" group-title="Canais | Kids",CARTOON NETWORK HD
+http://airloo.click:8880/live/20264972071740/185660543698/955901.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cartoonnetwork.png" group-title="Canais | Kids",CARTOON NETWORK SD
+http://airloo.click:8880/live/20264972071740/185660543698/955902.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverykids.png" group-title="Canais | Kids",DISCOVERY KIDS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955903.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverykids.png" group-title="Canais | Kids",DISCOVERY KIDS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955904.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/discoverykids.png" group-title="Canais | Kids",DISCOVERY KIDS SD
+http://airloo.click:8880/live/20264972071740/185660543698/955905.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloob.png" group-title="Canais | Kids",GLOOB FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955906.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloob.png" group-title="Canais | Kids",GLOOB HD
+http://airloo.click:8880/live/20264972071740/185660543698/955907.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloob.png" group-title="Canais | Kids",GLOOB SD
+http://airloo.click:8880/live/20264972071740/185660543698/955908.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloobinho.png" group-title="Canais | Kids",GLOOBINHO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955909.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloobinho.png" group-title="Canais | Kids",GLOOBINHO HD
+http://airloo.click:8880/live/20264972071740/185660543698/955910.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gloobinho.png" group-title="Canais | Kids",GLOOBINHO SD
+http://airloo.click:8880/live/20264972071740/185660543698/955911.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/boxkids.png" group-title="Canais | Kids",BOX KIDS TV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955912.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/boxkids.png" group-title="Canais | Kids",BOX KIDS TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955913.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/boxkids.png" group-title="Canais | Kids",BOX KIDS TV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955914.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ratimbum.png" group-title="Canais | Kids",TV RÁ TIM BUM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955916.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ratimbum.png" group-title="Canais | Kids",TV RÁ TIM BUM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955917.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ratimbum.png" group-title="Canais | Kids",TV RÁ TIM BUM SD
+http://airloo.click:8880/live/20264972071740/185660543698/955918.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dumdum.png" group-title="Canais | Kids",DUMDUM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955919.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dumdum.png" group-title="Canais | Kids",DUMDUM HD
+http://airloo.click:8880/live/20264972071740/185660543698/955920.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandsports.png" group-title="Canais | Esportes",BAND SPORTS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955922.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandsports.png" group-title="Canais | Esportes",BAND SPORTS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955923.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandsports.png" group-title="Canais | Esportes",BAND SPORTS SD
+http://airloo.click:8880/live/20264972071740/185660543698/955924.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv.png" group-title="Canais | Esportes",SPORTV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955925.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv.png" group-title="Canais | Esportes",SPORTV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955926.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv.png" group-title="Canais | Esportes",SPORTV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955927.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv2.png" group-title="Canais | Esportes",SPORTV 2 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955928.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv2.png" group-title="Canais | Esportes",SPORTV 2 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955929.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv2.png" group-title="Canais | Esportes",SPORTV 2 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955930.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv3.png" group-title="Canais | Esportes",SPORTV 3 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955931.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv3.png" group-title="Canais | Esportes",SPORTV 3 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955932.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportv3.png" group-title="Canais | Esportes",SPORTV 3 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955933.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn.png" group-title="Canais | Esportes",ESPN FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955934.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn.png" group-title="Canais | Esportes",ESPN HD
+http://airloo.click:8880/live/20264972071740/185660543698/955935.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn.png" group-title="Canais | Esportes",ESPN SD
+http://airloo.click:8880/live/20264972071740/185660543698/955936.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn2.png" group-title="Canais | Esportes",ESPN 2 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955937.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn2.png" group-title="Canais | Esportes",ESPN 2 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955938.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn2.png" group-title="Canais | Esportes",ESPN 2 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955939.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn3.png" group-title="Canais | Esportes",ESPN 3 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955940.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn3.png" group-title="Canais | Esportes",ESPN 3 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955941.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn3.png" group-title="Canais | Esportes",ESPN 3 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955942.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn4.png" group-title="Canais | Esportes",ESPN 4 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955943.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn4.png" group-title="Canais | Esportes",ESPN 4 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955944.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn4.png" group-title="Canais | Esportes",ESPN 4 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955945.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn5.png" group-title="Canais | Esportes",ESPN 5 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955946.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn5.png" group-title="Canais | Esportes",ESPN 5 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955947.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn5.png" group-title="Canais | Esportes",ESPN 5 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955948.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn6.png" group-title="Canais | Esportes",ESPN 6 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955949.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn6.png" group-title="Canais | Esportes",ESPN 6 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955950.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/espn6.png" group-title="Canais | Esportes",ESPN 6 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955951.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/getv.png" group-title="Canais | Esportes",GETV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955952.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/getv.png" group-title="Canais | Esportes",GETV HD
+http://airloo.click:8880/live/20264972071740/185660543698/955953.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/getv.png" group-title="Canais | Esportes",GETV SD
+http://airloo.click:8880/live/20264972071740/185660543698/955954.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/combate.png" group-title="Canais | Esportes",COMBATE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955955.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/combate.png" group-title="Canais | Esportes",COMBATE HD
+http://airloo.click:8880/live/20264972071740/185660543698/955956.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/combate.png" group-title="Canais | Esportes",COMBATE SD
+http://airloo.click:8880/live/20264972071740/185660543698/955957.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE CLUBES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955958.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE CLUBES HD
+http://airloo.click:8880/live/20264972071740/185660543698/955959.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE CLUBES SD
+http://airloo.click:8880/live/20264972071740/185660543698/955960.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE 6 FHD
+http://airloo.click:8880/live/20264972071740/185660543698/955973.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE 6 HD
+http://airloo.click:8880/live/20264972071740/185660543698/955974.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/premiere.png" group-title="Canais | Premiere",PREMIERE 6 SD
+http://airloo.click:8880/live/20264972071740/185660543698/955975.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/paramount+.png" group-title="Canais | Esportes Especiais",PARAMOUNT+ 01
+http://airloo.click:8880/live/20264972071740/185660543698/955982.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/paramount+.png" group-title="Canais | Esportes Especiais",PARAMOUNT+ 02
+http://airloo.click:8880/live/20264972071740/185660543698/955983.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/paramount+.png" group-title="Canais | Esportes Especiais",PARAMOUNT+ 03
+http://airloo.click:8880/live/20264972071740/185660543698/955984.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/paramount+.png" group-title="Canais | Esportes Especiais",PARAMOUNT+ 04
+http://airloo.click:8880/live/20264972071740/185660543698/955985.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportynet.png" group-title="Canais | Esportes Especiais",SPORTYNET HD
+http://airloo.click:8880/live/20264972071740/185660543698/955986.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportynet.png" group-title="Canais | Esportes Especiais",SPORTYNET+ 01
+http://airloo.click:8880/live/20264972071740/185660543698/955987.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportynet.png" group-title="Canais | Esportes Especiais",SPORTYNET+ 02
+http://airloo.click:8880/live/20264972071740/185660543698/955988.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sportynet.png" group-title="Canais | Esportes Especiais",SPORTYNET+ 03
+http://airloo.click:8880/live/20264972071740/185660543698/955989.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/xsports.png" group-title="Canais | Esportes Especiais",XSPORTS HD
+http://airloo.click:8880/live/20264972071740/185660543698/955990.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 01
+http://airloo.click:8880/live/20264972071740/185660543698/955991.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 02
+http://airloo.click:8880/live/20264972071740/185660543698/955992.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 03
+http://airloo.click:8880/live/20264972071740/185660543698/955993.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 04
+http://airloo.click:8880/live/20264972071740/185660543698/955994.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 05
+http://airloo.click:8880/live/20264972071740/185660543698/955995.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 06
+http://airloo.click:8880/live/20264972071740/185660543698/955996.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 07
+http://airloo.click:8880/live/20264972071740/185660543698/955997.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/hbomax.png" group-title="Canais | Esportes Especiais",HBO MAX 08
+http://airloo.click:8880/live/20264972071740/185660543698/955998.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 01
+http://airloo.click:8880/live/20264972071740/185660543698/955999.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 02
+http://airloo.click:8880/live/20264972071740/185660543698/956000.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 03
+http://airloo.click:8880/live/20264972071740/185660543698/956001.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 04
+http://airloo.click:8880/live/20264972071740/185660543698/956002.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 05
+http://airloo.click:8880/live/20264972071740/185660543698/956003.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 06
+http://airloo.click:8880/live/20264972071740/185660543698/956004.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 07
+http://airloo.click:8880/live/20264972071740/185660543698/956005.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/disney+.png" group-title="Canais | Esportes Especiais",DISNEY+ 08
+http://airloo.click:8880/live/20264972071740/185660543698/956006.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nsports.png" group-title="Canais | Esportes Especiais",NSPORTS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956007.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nsports.png" group-title="Canais | Esportes Especiais",NSPORTS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956008.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nsports.png" group-title="Canais | Esportes Especiais",NSPORTS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956009.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 01
+http://airloo.click:8880/live/20264972071740/185660543698/956010.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 02
+http://airloo.click:8880/live/20264972071740/185660543698/956011.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 03
+http://airloo.click:8880/live/20264972071740/185660543698/956012.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 04
+http://airloo.click:8880/live/20264972071740/185660543698/956013.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 05
+http://airloo.click:8880/live/20264972071740/185660543698/956014.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 06
+http://airloo.click:8880/live/20264972071740/185660543698/956015.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 07
+http://airloo.click:8880/live/20264972071740/185660543698/956016.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cazetv.png" group-title="Canais | Esportes Especiais",CAZÉTV 08
+http://airloo.click:8880/live/20264972071740/185660543698/956017.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 01
+http://airloo.click:8880/live/20264972071740/185660543698/956018.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 02
+http://airloo.click:8880/live/20264972071740/185660543698/956019.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 03
+http://airloo.click:8880/live/20264972071740/185660543698/956020.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 04
+http://airloo.click:8880/live/20264972071740/185660543698/956021.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 05
+http://airloo.click:8880/live/20264972071740/185660543698/956022.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 06
+http://airloo.click:8880/live/20264972071740/185660543698/956023.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 07
+http://airloo.click:8880/live/20264972071740/185660543698/956024.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primevideo.png" group-title="Canais | Esportes Especiais",PRIME VIDEO 08
+http://airloo.click:8880/live/20264972071740/185660543698/956025.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nba.png" group-title="Canais | NBA League Pass",NBA LEAGUE PASS 01
+http://airloo.click:8880/live/20264972071740/185660543698/956026.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nba.png" group-title="Canais | NBA League Pass",NBA LEAGUE PASS 02
+http://airloo.click:8880/live/20264972071740/185660543698/956027.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nba.png" group-title="Canais | NBA League Pass",NBA LEAGUE PASS 03
+http://airloo.click:8880/live/20264972071740/185660543698/956028.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nba.png" group-title="Canais | NBA League Pass",NBA LEAGUE PASS 04
+http://airloo.click:8880/live/20264972071740/185660543698/956029.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/nba.png" group-title="Canais | NBA League Pass",NBA LEAGUE PASS 05
+http://airloo.click:8880/live/20264972071740/185660543698/956030.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/netflixlive.png" group-title="Canais | Esportes Especiais",NETFLIX LIVE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956031.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ufc.png" group-title="Canais | Esportes Especiais",UFC FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956032.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ufc.png" group-title="Canais | Esportes Especiais",UFC HD
+http://airloo.click:8880/live/20264972071740/185660543698/956033.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/ufc.png" group-title="Canais | Esportes Especiais",UFC SD
+http://airloo.click:8880/live/20264972071740/185660543698/956034.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/formula1.png" group-title="Canais | Esportes Especiais",FÓRMULA 1 TV
+http://airloo.click:8880/live/20264972071740/185660543698/956035.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 01
+http://airloo.click:8880/live/20264972071740/185660543698/956036.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 02
+http://airloo.click:8880/live/20264972071740/185660543698/956037.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 03
+http://airloo.click:8880/live/20264972071740/185660543698/956038.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 04
+http://airloo.click:8880/live/20264972071740/185660543698/956039.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 05
+http://airloo.click:8880/live/20264972071740/185660543698/956040.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dazn.png" group-title="Canais | Esportes Especiais",DAZN 06
+http://airloo.click:8880/live/20264972071740/185660543698/956041.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalgoat.png" group-title="Canais | Esportes Especiais",CANAL GOAT 01
+http://airloo.click:8880/live/20264972071740/185660543698/956042.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalgoat.png" group-title="Canais | Esportes Especiais",CANAL GOAT 02
+http://airloo.click:8880/live/20264972071740/185660543698/956043.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalgoat.png" group-title="Canais | Esportes Especiais",CANAL GOAT 03
+http://airloo.click:8880/live/20264972071740/185660543698/956044.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplay.png" group-title="Canais | Globoplay",RECEITAS FAST HD
+http://airloo.click:8880/live/20264972071740/185660543698/956045.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplay.png" group-title="Canais | Globoplay",MALHAÇÃO FAST HD
+http://airloo.click:8880/live/20264972071740/185660543698/956046.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globoplay.png" group-title="Canais | Globoplay",D.P.A. FAST HD
+http://airloo.click:8880/live/20264972071740/185660543698/956047.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",CANAL DO ARTESANATO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956048.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",MANUAL DO MUNDO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956049.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",DESIMPEDIDOS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956050.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",ACELERADOS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956051.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",GOOD GAME TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/956052.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordplus.png" group-title="Canais | RecordPlus",FITDANCE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956053.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO DE JANEIRO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956054.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO DE JANEIRO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956055.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SÃO PAULO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956056.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SÃO PAULO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956057.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PORTO ALEGRE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956058.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PORTO ALEGRE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956059.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS CAXIAS DO SUL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956060.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS CAXIAS DO SUL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956061.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PASSO FUNDO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956062.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PASSO FUNDO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956063.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PELOTAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956064.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS PELOTAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956065.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS SANTA CRUZ DO SUL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956066.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RBS SANTA CRUZ DO SUL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956067.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC FLORIANÓPOLIS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956068.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC FLORIANÓPOLIS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956069.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC BLUMENAU FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956070.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC BLUMENAU HD
+http://airloo.click:8880/live/20264972071740/185660543698/956071.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC CHAPECÓ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956072.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC CHAPECÓ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956073.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC CRICIÚMA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956074.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC CRICIÚMA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956075.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC JOINVILLE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956076.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NSC JOINVILLE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956077.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC CURITIBA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956078.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC CURITIBA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956079.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC FOZ DO IGUAÇU FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956080.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC FOZ DO IGUAÇU HD
+http://airloo.click:8880/live/20264972071740/185660543698/956081.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC MARINGÁ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956082.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC MARINGÁ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956083.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC PARANAVAÍ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956084.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC PARANAVAÍ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956085.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC PONTA GROSSA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956086.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC PONTA GROSSA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956087.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC LONDRINA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956088.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RPC LONDRINA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956089.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV CAMPINAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956090.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV CAMPINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956091.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV RIBEIRÃO PRETO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956092.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV RIBEIRÃO PRETO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956093.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV SUL DE MINAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956094.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO EPTV SUL DE MINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956095.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ACRE RIO BRANCO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956096.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ACRE RIO BRANCO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956097.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BELÉM FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956098.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BELÉM HD
+http://airloo.click:8880/live/20264972071740/185660543698/956099.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BRASÍLIA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956100.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BRASÍLIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956101.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MINAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956102.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956103.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NORDESTE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956104.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO NORDESTE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956105.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MANAUS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956106.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MANAUS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956107.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ANHANGUERA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956108.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ANHANGUERA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956109.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BAHIA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956110.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO BAHIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956111.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TEM BAURU FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956112.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TEM BAURU HD
+http://airloo.click:8880/live/20264972071740/185660543698/956113.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TEM SOROCABA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956114.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TEM SOROCABA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956115.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TRIBUNA SANTOS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956116.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TRIBUNA SANTOS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956117.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VANG. S.J. CAMPOS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956118.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VANG. S.J. CAMPOS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956119.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VANG. TAUBATÉ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956120.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VANG. TAUBATÉ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956121.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VERDES MARES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956122.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO VERDES MARES HD
+http://airloo.click:8880/live/20264972071740/185660543698/956123.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO CENTRO AMÉRICA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956124.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO CENTRO AMÉRICA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956125.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV ALTO LITORAL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956126.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV ALTO LITORAL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956127.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV DOS VALES FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956128.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV DOS VALES HD
+http://airloo.click:8880/live/20264972071740/185660543698/956129.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV GRANDE MINAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956130.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTER TV GRANDE MINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956131.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ALAGOAS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956132.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ALAGOAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956133.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ASA BRANCA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956134.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO ASA BRANCA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956135.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO FRONTEIRA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956136.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO FRONTEIRA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956137.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO GAZETA SUL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956138.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO GAZETA SUL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956139.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTEG. JUIZ DE FORA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956140.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO INTEG. JUIZ DE FORA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956141.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MORENA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956142.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MORENA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956143.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO SUL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956144.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO SUL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956145.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SERRA MAR FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956146.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SERRA MAR HD
+http://airloo.click:8880/live/20264972071740/185660543698/956147.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SERGIPE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956148.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SERGIPE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956149.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MIRANTE SÃO LUÍS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956150.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MIRANTE SÃO LUÍS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956151.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MIRANTE IMPERATRIZ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956152.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MIRANTE IMPERATRIZ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956153.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SUBAÉ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956154.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO SUBAÉ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956155.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO PRETO FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956156.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO RIO PRETO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956157.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO REDE AMAZÔNICA BOA VISTA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956158.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO REDE AMAZÔNICA BOA VISTA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956159.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MACAPÁ FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956160.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO MACAPÁ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956161.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TV CLUBE FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956162.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globo.png" group-title="Canais | Rede Globo",GLOBO TV CLUBE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956163.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD RIO DE JANEIRO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956164.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD SÃO PAULO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956165.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD PORTO ALEGRE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956166.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD BAHIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956167.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD BELÉM HD
+http://airloo.click:8880/live/20264972071740/185660543698/956168.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD BRASÍLIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956169.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD GOIÁS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956170.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD MANAUS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956171.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD MINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956172.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD BAHIA ITABUNA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956173.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD SANTOS E VALE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956174.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD RIBEIRÃO PRETO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956175.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD RIO PRETO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956176.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD BAURU HD
+http://airloo.click:8880/live/20264972071740/185660543698/956177.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD CAMPOS DOS GOYTACAZES HD
+http://airloo.click:8880/live/20264972071740/185660543698/956178.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD RECIFE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956179.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD FLORIANÓPOLIS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956180.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD VITÓRIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956181.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD CAMPINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956182.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD FORTALEZA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956183.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/record.png" group-title="Canais | Record TV",RECORD PARANÁ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956184.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND RIO DE JANEIRO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956185.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND SÃO PAULO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956186.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND RIO GRANDE DO SUL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956187.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND BAHIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956188.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND BRASÍLIA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956189.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND MINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956190.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND PAULISTA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956191.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND RIO GRANDE DO NORTE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956192.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND VALE HD
+http://airloo.click:8880/live/20264972071740/185660543698/956193.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND CAMPINAS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956194.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/band.png" group-title="Canais | Band",BAND PARANÁ HD
+http://airloo.click:8880/live/20264972071740/185660543698/956195.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/agro+.png" group-title="Canais | Abertos",AGRO MAIS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956196.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/agro+.png" group-title="Canais | Abertos",AGRO MAIS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956197.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/agro+.png" group-title="Canais | Abertos",AGRO MAIS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956198.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canaldoboi.png" group-title="Canais | Abertos",CANAL DO BOI HD
+http://airloo.click:8880/live/20264972071740/185660543698/956199.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/canalrural.png" group-title="Canais | Abertos",CANAL RURAL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956200.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/futura.png" group-title="Canais | Abertos",CANAL FUTURA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956201.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/futura.png" group-title="Canais | Abertos",CANAL FUTURA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956202.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/futura.png" group-title="Canais | Abertos",CANAL FUTURA SD
+http://airloo.click:8880/live/20264972071740/185660543698/956203.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvcultura.png" group-title="Canais | Abertos",CULTURA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956204.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvcultura.png" group-title="Canais | Abertos",CULTURA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956205.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvcultura.png" group-title="Canais | Abertos",CULTURA SD
+http://airloo.click:8880/live/20264972071740/185660543698/956206.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gazeta.png" group-title="Canais | Abertos",GAZETA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956207.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/playtv.png" group-title="Canais | Abertos",PLAY TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/956208.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvpampa.png" group-title="Canais | Abertos",TV PAMPA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956209.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/agrocanal.png" group-title="Canais | Abertos",AGRO CANAL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956210.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redetv.png" group-title="Canais | Abertos",REDETV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956211.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redetv.png" group-title="Canais | Abertos",REDETV HD
+http://airloo.click:8880/live/20264972071740/185660543698/956212.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redetv.png" group-title="Canais | Abertos",REDETV SD
+http://airloo.click:8880/live/20264972071740/185660543698/956213.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbt.png" group-title="Canais | Abertos",SBT FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956214.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbt.png" group-title="Canais | Abertos",SBT HD
+http://airloo.click:8880/live/20264972071740/185660543698/956215.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbt.png" group-title="Canais | Abertos",SBT SD
+http://airloo.click:8880/live/20264972071740/185660543698/956216.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbt.png" group-title="Canais | Abertos",TV ARATU HD
+http://airloo.click:8880/live/20264972071740/185660543698/956217.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redecnt.png" group-title="Canais | Abertos",REDE CNT HD
+http://airloo.click:8880/live/20264972071740/185660543698/956218.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redebrasil.png" group-title="Canais | Abertos",REDE BRASIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956219.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/terraviva.png" group-title="Canais | Abertos",TERRA VIVA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956220.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvbrasil.png" group-title="Canais | Abertos",TV BRASIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956221.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvdiario.png" group-title="Canais | Abertos",TV DIÁRIO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956222.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvcamara.png" group-title="Canais | Abertos",TV CÂMARA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956223.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvsenado.png" group-title="Canais | Abertos",TV SENADO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956224.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvjustica.png" group-title="Canais | Abertos",TV JUSTIÇA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956225.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/gov.png" group-title="Canais | Abertos",CANAL GOV HD
+http://airloo.click:8880/live/20264972071740/185660543698/956226.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bis.png" group-title="Canais | Musicais",BIS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956227.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bis.png" group-title="Canais | Musicais",BIS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956228.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bis.png" group-title="Canais | Musicais",BIS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956229.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/multishow.png" group-title="Canais | Musicais",MULTISHOW FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956230.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/multishow.png" group-title="Canais | Musicais",MULTISHOW HD
+http://airloo.click:8880/live/20264972071740/185660543698/956231.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/multishow.png" group-title="Canais | Musicais",MULTISHOW SD
+http://airloo.click:8880/live/20264972071740/185660543698/956232.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/musicboxbrazil.png" group-title="Canais | Musicais",MUSIC BOX BRAZIL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956233.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/musicboxbrazil.png" group-title="Canais | Musicais",MUSIC BOX BRAZIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956234.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/musicboxbrazil.png" group-title="Canais | Musicais",MUSIC BOX BRAZIL SD
+http://airloo.click:8880/live/20264972071740/185660543698/956235.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primeboxbrazil.png" group-title="Canais | Musicais",PRIME BOX BRAZIL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956236.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primeboxbrazil.png" group-title="Canais | Musicais",PRIME BOX BRAZIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956237.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/primeboxbrazil.png" group-title="Canais | Musicais",PRIME BOX BRAZIL SD
+http://airloo.click:8880/live/20264972071740/185660543698/956238.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandnews.png" group-title="Canais | Notícias",BAND NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956239.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandnews.png" group-title="Canais | Notícias",BAND NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956240.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bandnews.png" group-title="Canais | Notícias",BAND NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956241.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnnbrasil.png" group-title="Canais | Notícias",CNN BRASIL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956243.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnnbrasil.png" group-title="Canais | Notícias",CNN BRASIL SD
+http://airloo.click:8880/live/20264972071740/185660543698/956244.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnninternational.png" group-title="Canais | Notícias",CNN INTERNATIONAL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956245.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnninternational.png" group-title="Canais | Notícias",CNN INTERNATIONAL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956246.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnninternational.png" group-title="Canais | Notícias",CNN INTERNATIONAL SD
+http://airloo.click:8880/live/20264972071740/185660543698/956247.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnnmoney.png" group-title="Canais | Notícias",CNN MONEY FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956248.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnnmoney.png" group-title="Canais | Notícias",CNN MONEY HD
+http://airloo.click:8880/live/20264972071740/185660543698/956249.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnnmoney.png" group-title="Canais | Notícias",CNN MONEY SD
+http://airloo.click:8880/live/20264972071740/185660543698/956250.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globonews.png" group-title="Canais | Notícias",GLOBO NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956252.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/globonews.png" group-title="Canais | Notícias",GLOBO NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956253.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/jovempannews.png" group-title="Canais | Notícias",JOVEM PAN NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956254.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/jovempannews.png" group-title="Canais | Notícias",JOVEM PAN NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956255.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/jovempannews.png" group-title="Canais | Notícias",JOVEM PAN NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956256.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordnews.png" group-title="Canais | Notícias",RECORD NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956257.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordnews.png" group-title="Canais | Notícias",RECORD NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956258.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/recordnews.png" group-title="Canais | Notícias",RECORD NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956259.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnbc.png" group-title="Canais | Notícias",CNBC FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956260.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnbc.png" group-title="Canais | Notícias",CNBC HD
+http://airloo.click:8880/live/20264972071740/185660543698/956261.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cnbc.png" group-title="Canais | Notícias",CNBC SD
+http://airloo.click:8880/live/20264972071740/185660543698/956262.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dw.png" group-title="Canais | Notícias",DW FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956263.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dw.png" group-title="Canais | Notícias",DW HD
+http://airloo.click:8880/live/20264972071740/185660543698/956264.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/dw.png" group-title="Canais | Notícias",DW SD
+http://airloo.click:8880/live/20264972071740/185660543698/956265.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bm&c.png" group-title="Canais | Notícias",BM&C NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956266.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bm&c.png" group-title="Canais | Notícias",BM&C NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956267.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bm&c.png" group-title="Canais | Notícias",BM&C NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956268.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/oestetv.png" group-title="Canais | Notícias",OESTE TV FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956269.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/oestetv.png" group-title="Canais | Notícias",OESTE TV HD
+http://airloo.click:8880/live/20264972071740/185660543698/956270.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/oestetv.png" group-title="Canais | Notícias",OESTE TV SD
+http://airloo.click:8880/live/20264972071740/185660543698/956271.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bbcnews.png" group-title="Canais | Notícias",BBC NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956272.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bbcnews.png" group-title="Canais | Notícias",BBC NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956273.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bbcnews.png" group-title="Canais | Notícias",BBC NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956274.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/skynews.png" group-title="Canais | Notícias",SKY NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956275.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/skynews.png" group-title="Canais | Notícias",SKY NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956276.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/skynews.png" group-title="Canais | Notícias",SKY NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956277.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbtnews.png" group-title="Canais | Notícias",SBT NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956278.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbtnews.png" group-title="Canais | Notícias",SBT NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956279.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/sbtnews.png" group-title="Canais | Notícias",SBT NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956280.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bloomberg.png" group-title="Canais | Notícias",BLOOMBERG FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956281.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bloomberg.png" group-title="Canais | Notícias",BLOOMBERG HD
+http://airloo.click:8880/live/20264972071740/185660543698/956282.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/bloomberg.png" group-title="Canais | Notícias",BLOOMBERG SD
+http://airloo.click:8880/live/20264972071740/185660543698/956283.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foxnews.png" group-title="Canais | Notícias",FOX NEWS FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956284.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foxnews.png" group-title="Canais | Notícias",FOX NEWS HD
+http://airloo.click:8880/live/20264972071740/185660543698/956285.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/foxnews.png" group-title="Canais | Notícias",FOX NEWS SD
+http://airloo.click:8880/live/20264972071740/185660543698/956286.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cancaonova.png" group-title="Canais | Religiosos",CANÇÃO NOVA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956287.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cancaonova.png" group-title="Canais | Religiosos",CANÇÃO NOVA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956288.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/cancaonova.png" group-title="Canais | Religiosos",CANÇÃO NOVA SD
+http://airloo.click:8880/live/20264972071740/185660543698/956289.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redegospel.png" group-title="Canais | Religiosos",REDE GOSPEL FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956290.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redegospel.png" group-title="Canais | Religiosos",REDE GOSPEL HD
+http://airloo.click:8880/live/20264972071740/185660543698/956291.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redegospel.png" group-title="Canais | Religiosos",REDE GOSPEL SD
+http://airloo.click:8880/live/20264972071740/185660543698/956292.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redevida.png" group-title="Canais | Religiosos",REDE VIDA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956293.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redevida.png" group-title="Canais | Religiosos",REDE VIDA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956294.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redevida.png" group-title="Canais | Religiosos",REDE VIDA SD
+http://airloo.click:8880/live/20264972071740/185660543698/956295.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/aparecida.png" group-title="Canais | Religiosos",TV APARECIDA FHD
+http://airloo.click:8880/live/20264972071740/185660543698/956296.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/aparecida.png" group-title="Canais | Religiosos",TV APARECIDA HD
+http://airloo.click:8880/live/20264972071740/185660543698/956297.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/aparecida.png" group-title="Canais | Religiosos",TV APARECIDA SD
+http://airloo.click:8880/live/20264972071740/185660543698/956298.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/novotempo.png" group-title="Canais | Religiosos",TV NOVO TEMPO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956299.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/paieterno.png" group-title="Canais | Religiosos",TV PAI ETERNO HD
+http://airloo.click:8880/live/20264972071740/185660543698/956300.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/redesuper.png" group-title="Canais | Religiosos",REDE SUPER HD
+http://airloo.click:8880/live/20264972071740/185660543698/956301.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/rittv.png" group-title="Canais | Religiosos",RIT HD
+http://airloo.click:8880/live/20264972071740/185660543698/956302.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/tvevangelizar.png" group-title="Canais | Religiosos",TV EVANGELIZAR HD
+http://airloo.click:8880/live/20264972071740/185660543698/956303.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] TEMPESTADE NO MAR
+http://airloo.click:8880/live/20264972071740/185660543698/956304.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] ÁGUA CORRENTE
+http://airloo.click:8880/live/20264972071740/185660543698/956305.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] RIO COM NEVASCA
+http://airloo.click:8880/live/20264972071740/185660543698/956306.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] PRAIA PARADISÍACA
+http://airloo.click:8880/live/20264972071740/185660543698/956307.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] NOITE DE LUA CHEIA
+http://airloo.click:8880/live/20264972071740/185660543698/956308.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] FUNDO DO MAR
+http://airloo.click:8880/live/20264972071740/185660543698/956309.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] CHUVA NA JANELA
+http://airloo.click:8880/live/20264972071740/185660543698/956310.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] CACHOEIRA NA FLORESTA
+http://airloo.click:8880/live/20264972071740/185660543698/956311.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] LAREIRA
+http://airloo.click:8880/live/20264972071740/185660543698/956312.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Relaxantes",[24H] CHUVA TELA PRETA
+http://airloo.click:8880/live/20264972071740/185660543698/956313.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] 3 PALAVRINHAS
+http://airloo.click:8880/live/20264972071740/185660543698/956314.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] CAVERNA DO DRAGÃO
+http://airloo.click:8880/live/20264972071740/185660543698/956315.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] AS MENINAS SUPERPODEROSAS
+http://airloo.click:8880/live/20264972071740/185660543698/956316.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] SNOOPY
+http://airloo.click:8880/live/20264972071740/185660543698/956317.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DIGIMON
+http://airloo.click:8880/live/20264972071740/185660543698/956318.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PATRULHA CANINA
+http://airloo.click:8880/live/20264972071740/185660543698/956319.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BOKU NO HERO ACADEMIA
+http://airloo.click:8880/live/20264972071740/185660543698/956320.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BATMAN: A SÉRIE ANIMADA
+http://airloo.click:8880/live/20264972071740/185660543698/956321.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] LIGA DA JUSTIÇA: SEM LIMITES
+http://airloo.click:8880/live/20264972071740/185660543698/956322.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] LIGA DA JUSTIÇA
+http://airloo.click:8880/live/20264972071740/185660543698/956323.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] SUPER CHOQUE
+http://airloo.click:8880/live/20264972071740/185660543698/956324.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] UMA FAMÍLIA DA PESADA
+http://airloo.click:8880/live/20264972071740/185660543698/956325.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS SIMPSONS
+http://airloo.click:8880/live/20264972071740/185660543698/956326.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] RICK E MORTY
+http://airloo.click:8880/live/20264972071740/185660543698/956327.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BABY LOONEY TUNES
+http://airloo.click:8880/live/20264972071740/185660543698/956328.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] O INCRÍVEL MUNDO DE GUMBALL
+http://airloo.click:8880/live/20264972071740/185660543698/956329.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HORA DE AVENTURA
+http://airloo.click:8880/live/20264972071740/185660543698/956330.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HOMEM-ARANHA
+http://airloo.click:8880/live/20264972071740/185660543698/956331.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HOMEM-ARANHA: ULTIMATE
+http://airloo.click:8880/live/20264972071740/185660543698/956332.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HOMEM-ARANHA: AÇÃO SEM LIMITES
+http://airloo.click:8880/live/20264972071740/185660543698/956333.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] MANDA-CHUVA
+http://airloo.click:8880/live/20264972071740/185660543698/956334.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] ONE PUNCH-MAN
+http://airloo.click:8880/live/20264972071740/185660543698/956335.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] AS AVENTURAS DE JACKIE CHAN
+http://airloo.click:8880/live/20264972071740/185660543698/956336.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] A TURMA DO PATETA
+http://airloo.click:8880/live/20264972071740/185660543698/956337.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] TOM E JERRY
+http://airloo.click:8880/live/20264972071740/185660543698/956338.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS VINGADORES
+http://airloo.click:8880/live/20264972071740/185660543698/956339.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS CAVALEIROS DO ZODÍACO
+http://airloo.click:8880/live/20264972071740/185660543698/956340.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] WOLVERINE E OS X-MEN
+http://airloo.click:8880/live/20264972071740/185660543698/956341.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] X-MEN: EVOLUTION
+http://airloo.click:8880/live/20264972071740/185660543698/956342.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HOMEM DE FERRO
+http://airloo.click:8880/live/20264972071740/185660543698/956343.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] IRON MAN
+http://airloo.click:8880/live/20264972071740/185660543698/956344.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] TRÊS ESPIÃS DEMAIS
+http://airloo.click:8880/live/20264972071740/185660543698/956345.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BOB ESPONJA
+http://airloo.click:8880/live/20264972071740/185660543698/956346.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] O MÁSKARA
+http://airloo.click:8880/live/20264972071740/185660543698/956347.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DEATH NOTE
+http://airloo.click:8880/live/20264972071740/185660543698/956348.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] HE-MAN
+http://airloo.click:8880/live/20264972071740/185660543698/956349.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] KND: A TURMA DO BAIRRO
+http://airloo.click:8880/live/20264972071740/185660543698/956350.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] LOONEY TUNES
+http://airloo.click:8880/live/20264972071740/185660543698/956351.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PAPA-LÉGUAS
+http://airloo.click:8880/live/20264972071740/185660543698/956352.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] GAGUINHO E PATOLINO
+http://airloo.click:8880/live/20264972071740/185660543698/956353.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PIU-PIU E FRAJOLA
+http://airloo.click:8880/live/20264972071740/185660543698/956354.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PICA-PAU
+http://airloo.click:8880/live/20264972071740/185660543698/956355.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] SCOOBY-DOO
+http://airloo.click:8880/live/20264972071740/185660543698/956356.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] THUNDERCATS
+http://airloo.click:8880/live/20264972071740/185660543698/956357.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] AMERICAN DAD!
+http://airloo.click:8880/live/20264972071740/185660543698/956358.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] APENAS UM SHOW
+http://airloo.click:8880/live/20264972071740/185660543698/956359.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BABY SHARK
+http://airloo.click:8880/live/20264972071740/185660543698/956360.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BEYBLADE
+http://airloo.click:8880/live/20264972071740/185660543698/956361.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BLAZE E OS MONSTER MACHINES
+http://airloo.click:8880/live/20264972071740/185660543698/956362.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] BOB ZOOM
+http://airloo.click:8880/live/20264972071740/185660543698/956363.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] CORRIDA MALUCA
+http://airloo.click:8880/live/20264972071740/185660543698/956364.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DESENHOS BÍBLICOS
+http://airloo.click:8880/live/20264972071740/185660543698/956365.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DORA E SEUS AMIGOS
+http://airloo.click:8880/live/20264972071740/185660543698/956366.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DRAGON BALL
+http://airloo.click:8880/live/20264972071740/185660543698/956367.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DRAGON BALL Z
+http://airloo.click:8880/live/20264972071740/185660543698/956368.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DRAGON BALL KAI
+http://airloo.click:8880/live/20264972071740/185660543698/956369.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] DRAGON BALL SUPER
+http://airloo.click:8880/live/20264972071740/185660543698/956370.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] FUTURAMA
+http://airloo.click:8880/live/20264972071740/185660543698/956371.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] GALINHA PINTADINHA
+http://airloo.click:8880/live/20264972071740/185660543698/956372.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] MASHA E O URSO
+http://airloo.click:8880/live/20264972071740/185660543698/956373.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] MR. BEAN
+http://airloo.click:8880/live/20264972071740/185660543698/956374.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] MUNDO BITA
+http://airloo.click:8880/live/20264972071740/185660543698/956375.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] NARUTO
+http://airloo.click:8880/live/20264972071740/185660543698/956376.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] O NOVO PICA-PAU
+http://airloo.click:8880/live/20264972071740/185660543698/956377.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] ONE PIECE
+http://airloo.click:8880/live/20264972071740/185660543698/956378.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS FLINTSTONES
+http://airloo.click:8880/live/20264972071740/185660543698/956379.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS JETSONS
+http://airloo.click:8880/live/20264972071740/185660543698/956380.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] OS JOVENS TITÃS
+http://airloo.click:8880/live/20264972071740/185660543698/956381.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PATATI PATATÁ
+http://airloo.click:8880/live/20264972071740/185660543698/956382.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] PEPPA PIG
+http://airloo.click:8880/live/20264972071740/185660543698/956383.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] POKÉMON
+http://airloo.click:8880/live/20264972071740/185660543698/956384.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] SANTIAGO DOS MARES
+http://airloo.click:8880/live/20264972071740/185660543698/956385.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] SONIC THE HEDGEHOG
+http://airloo.click:8880/live/20264972071740/185660543698/956386.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Desenhos 24h",[24H] YIN YANG YO!
+http://airloo.click:8880/live/20264972071740/185660543698/956387.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] AEROPORTO MIAMI
+http://airloo.click:8880/live/20264972071740/185660543698/956388.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] AEROPORTO: ÁREA RESTRITA
+http://airloo.click:8880/live/20264972071740/185660543698/956389.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] OPERAÇÃO FRONTEIRA: BRASIL
+http://airloo.click:8880/live/20264972071740/185660543698/956390.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] QUILOS MORTAIS
+http://airloo.click:8880/live/20264972071740/185660543698/956391.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] BODYCAM
+http://airloo.click:8880/live/20264972071740/185660543698/956392.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] A GRANDE FAMÍLIA DO ALASCA
+http://airloo.click:8880/live/20264972071740/185660543698/956393.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] AS PIORES PRISÕES DO MUNDO
+http://airloo.click:8880/live/20264972071740/185660543698/956394.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] O MISTÉRIO DO TRIÂNGULO DAS BERMUDAS
+http://airloo.click:8880/live/20264972071740/185660543698/956395.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] CONSTRUÇÕES NO ALASCA
+http://airloo.click:8880/live/20264972071740/185660543698/956396.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] VIDA REMOTA
+http://airloo.click:8880/live/20264972071740/185660543698/956397.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] LARGADOS E PELADOS
+http://airloo.click:8880/live/20264972071740/185660543698/956398.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] LARGADOS E PELADOS: LATINOS
+http://airloo.click:8880/live/20264972071740/185660543698/956399.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",A PATROA E AS CRIANÇAS
+http://airloo.click:8880/live/20264972071740/185660543698/956400.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] TODO MUNDO ODEIA O CHRIS
+http://airloo.click:8880/live/20264972071740/185660543698/956401.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] THE BIG BANG THEORY
+http://airloo.click:8880/live/20264972071740/185660543698/956402.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] DOIS HOMENS E MEIO
+http://airloo.click:8880/live/20264972071740/185660543698/956403.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] SMALLVILLE
+http://airloo.click:8880/live/20264972071740/185660543698/956404.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] UM MALUCO NO PEDAÇO
+http://airloo.click:8880/live/20264972071740/185660543698/956405.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",O ETEIMOSO
+http://airloo.click:8880/live/20264972071740/185660543698/956406.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] MR. BEAN
+http://airloo.click:8880/live/20264972071740/185660543698/956408.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] FAMÍLIA DINOSSAUROS
+http://airloo.click:8880/live/20264972071740/185660543698/956409.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] ALIENÍGENAS DO PASSADO
+http://airloo.click:8880/live/20264972071740/185660543698/956410.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] LARGADOS E PELADOS: A TRIBO
+http://airloo.click:8880/live/20264972071740/185660543698/956411.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] FEBRE DO OURO
+http://airloo.click:8880/live/20264972071740/185660543698/956412.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/24h.png" group-title="Canais | Séries 24h",[24H] FRIENDS
+http://airloo.click:8880/live/20264972071740/185660543698/956413.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] MR BEAST
+http://airloo.click:8880/live/20264972071740/185660543698/956414.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] VOCÊ SABIA?
+http://airloo.click:8880/live/20264972071740/185660543698/956415.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] FATOS DESCONHECIDOS
+http://airloo.click:8880/live/20264972071740/185660543698/956416.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] EI NERD
+http://airloo.click:8880/live/20264972071740/185660543698/956417.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] CIÊNCIA TODO DIA
+http://airloo.click:8880/live/20264972071740/185660543698/956418.ts
+#EXTINF:-1 tvg-logo="https://7svoficial.com/canais/youtube24h.png" group-title="Canais | YouTube",[24H] MANUAL DO MUNDO
+http://airloo.click:8880/live/20264972071740/185660543698/956419.ts
